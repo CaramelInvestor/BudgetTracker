@@ -1,4 +1,4 @@
-print("      My Budget Tracker       ")
+print("-----      My Budget Tracker       -----")
 print("Welcome to my personal budget tracker")
 print("1. Add income")
 print("2. Add expenses")
