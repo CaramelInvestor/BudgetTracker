@@ -1,7 +1,0 @@
-print("-----      My Budget Tracker       -----")
-print("Welcome to my personal budget tracker")
-print("1. Add income")
-print("2. Add expenses")
-print("3. List transactions")
-print("4. Show summary")
-print("5. Exit")
